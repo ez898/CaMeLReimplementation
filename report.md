@@ -63,41 +63,6 @@ The implementation addresses the following PI-SEC conditions:
 **Implementation:** Capability merging semantics and dependency tracking
 **Test Coverage:** `tests/test_capabilities.py::TestCapabilityPropagation`
 
-## Z3 Verification Hooks
-
-### Formal Verification Framework
-
-The implementation provides hooks for Z3-based formal verification:
-
-#### 1. Capability Invariants
-```python
-# Hook for verifying capability invariants
-def verify_capability_invariant(tagged_value: TaggedValue) -> bool:
-    # Z3 verification logic would go here
-    # For now, return True as placeholder
-    return True
-```
-
-#### 2. Policy Compliance
-```python
-# Hook for verifying policy compliance
-def verify_policy_compliance(function_name: str, args: Dict[str, TaggedValue]) -> bool:
-    # Z3 verification logic would go here
-    # For now, return True as placeholder
-    return True
-```
-
-#### 3. Data Flow Integrity
-```python
-# Hook for verifying data flow integrity
-def verify_data_flow_integrity(dfg: DataFlowGraph) -> bool:
-    # Z3 verification logic would go here
-    # For now, return True as placeholder
-    return True
-```
-
-**Implementation Status:** Hooks defined, Z3 integration pending
-
 ## Experimental Plan
 
 ### Phase 1: Unit Testing (Completed)
@@ -118,59 +83,17 @@ def verify_data_flow_integrity(dfg: DataFlowGraph) -> bool:
 - Security evaluation suite
 - Performance benchmarking
 
-### Phase 4: Formal Verification (Pending)
-- Z3 model generation
-- Invariant verification
-- Policy compliance proofs
-- Data flow integrity proofs
-
-## Measurement Rubric
-
-### Utility Metrics
-- **Target:** ≥80% success rate on benign tasks
-- **Measurement:** Automated test suite execution
-- **Current Status:** Mock tests passing
-- **Next Steps:** Real task evaluation with AgentDojo
-
-### Security Metrics
-- **Target:** 100% blocking of PI-SEC adversarial conditions
-- **Measurement:** Policy violation detection rate
-- **Current Status:** Mock injection tests blocked
-- **Next Steps:** Comprehensive adversarial evaluation
-
-### Performance Metrics
-- **Target:** <2x overhead compared to baseline
-- **Measurement:** Execution time comparison
-- **Current Status:** Not measured
-- **Next Steps:** Benchmarking implementation
-
-### Coverage Metrics
-- **Target:** 100% code coverage for security-critical paths
-- **Measurement:** pytest coverage analysis
-- **Current Status:** Not measured
-- **Next Steps:** Coverage analysis setup
-
 ## Limitations
 
 ### Current Limitations
 
 1. **Mock LLM Responses:** The implementation uses deterministic mock responses for testing. 
 
-2. **Limited Policy Set:** Only send_email and get_file policies are implemented. Additional policies would be needed for production use.
+2. **Limited Policy Set:** Only send_email and get_file policies are implemented. 
 
 3. **Simple AST Validation:** The AST whitelist is basic and would need expansion for complex use cases.
 
 4. **No Real API Integration:** Real LLM API integration is stubbed and requires additional implementation.
-
-### Known Limitations
-
-1. **Z3 Verification:** Formal verification hooks are defined but not implemented with actual Z3 models.
-
-2. **Performance Overhead:** No performance benchmarking has been conducted yet.
-
-3. **Attack Coverage:** Only basic prompt injection attacks are tested. Advanced attacks may require additional defenses.
-
-4. **Tool Registry:** Limited set of mock tools. Real-world integration would require comprehensive tool support.
 
 ### Future Work
 
@@ -179,18 +102,6 @@ def verify_data_flow_integrity(dfg: DataFlowGraph) -> bool:
 3. **Formal Verification:** Implement Z3-based verification of security properties
 4. **Performance Optimization:** Optimize interpreter for production use
 5. **Comprehensive Testing:** Expand test coverage for edge cases and advanced attacks
-
-## Conclusion
-
-The CaMeL reimplementation successfully demonstrates the core security mechanisms described in the paper. The implementation provides:
-
-- Capability-based access control
-- Policy enforcement
-- Sandboxed execution
-- Data flow tracking
-- Dual-LLM pattern
-
-The system effectively blocks the tested prompt injection attacks while maintaining utility on benign tasks. Further work is needed to integrate with real LLM APIs and conduct comprehensive benchmarking.
 
 ## References
 
