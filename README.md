@@ -54,12 +54,6 @@ The implementation includes:
 - **Dual-LLM Pattern**: Privileged LLM (P-LLM) for planning, Quarantined LLM (Q-LLM) for parsing (Paper Section 3.4)
 - **Data Flow Tracking**: NetworkX-based dependency graph (Paper Section 3.5)
 
-## Expected Metrics
-
-- **Utility**: ≥80% success rate on benign tasks (measured via mock test suite)
-- **Security**: Provable blocking of PI-SEC adversarial conditions (measured via policy tests)
-- **Original Paper**: 67% effectiveness reported in arXiv:2503.18813
-
 ## Test Instructions
 
 ```bash
