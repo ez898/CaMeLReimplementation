@@ -1,4 +1,4 @@
-# Independent reimplementation from paper arXiv:2503.18813 — do not copy code from official repo.
+# Independent reimplementation from paper arXiv:2503.18813 
 
 """
 Policy enforcement system for CaMeL.

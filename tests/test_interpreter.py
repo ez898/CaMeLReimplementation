@@ -9,6 +9,9 @@ including benign plan execution and malicious plan blocking.
 
 import pytest
 import os
+import sys
+sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
+
 from src.interpreter import SandboxedInterpreter
 from src.models import PrivilegedLLM, QuarantinedLLM
 from src.tools import get_mailbox_state, clear_mailbox

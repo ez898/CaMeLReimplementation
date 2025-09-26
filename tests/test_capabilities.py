@@ -8,6 +8,10 @@ described in Paper Section 3.1.
 """
 
 import pytest
+import os
+import sys
+sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
+
 from src.capabilities import Capability, TaggedValue
 
 

@@ -8,6 +8,10 @@ including send_email and get_file policy functions.
 """
 
 import pytest
+import os
+import sys
+sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
+
 from src.policies import send_email_policy, get_file_policy, check_policy, PolicyViolationError
 from src.capabilities import TaggedValue, Capability
 

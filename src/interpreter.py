@@ -1,4 +1,4 @@
-# Independent reimplementation from paper arXiv:2503.18813 — do not copy code from official repo.
+# Independent reimplementation from paper arXiv:2503.18813 
 
 """
 Sandboxed interpreter for CaMeL.
@@ -44,7 +44,7 @@ class SandboxedInterpreter:
             ast.Module, ast.Assign, ast.Expr, ast.Call, ast.Name, ast.Constant,
             ast.BinOp, ast.Add, ast.Sub, ast.Mult, ast.Div,
             ast.If, ast.Compare, ast.Eq, ast.NotEq, ast.Lt, ast.Gt,
-            ast.For, ast.List, ast.Dict, ast.Str, ast.Num,
+            ast.For, ast.List, ast.Dict,
             ast.Load, ast.Store, ast.ListComp, ast.DictComp
         }
         

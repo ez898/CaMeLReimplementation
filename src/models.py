@@ -1,4 +1,4 @@
-# Independent reimplementation from paper arXiv:2503.18813 — do not copy code from official repo.
+# Independent reimplementation from paper arXiv:2503.18813 
 
 """
 LLM wrappers for CaMeL's Dual-LLM pattern.
