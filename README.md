@@ -10,7 +10,6 @@ This project is a self-contained, independent reimplementation of CaMeL (CApabil
 
 **Defeating Prompt Injections by Design**  
 arXiv:2503.18813, June 2025  
-Original CaMeL result: 67% effectiveness
 
 ## Quickstart (Offline Mode)
 
